@@ -1,4 +1,0 @@
-2025-11-18T21:38:43 user: Please interview me on Python.
-2025-11-18T21:38:45 bot: What are list comprehensions in Python and how do they differ from using a for loop to create a list?
-2025-11-18T21:39:02 user: star jello
-2025-11-18T21:39:03 bot: In Python, how would you handle exceptions to ensure that your program doesn't crash when an error occurs?

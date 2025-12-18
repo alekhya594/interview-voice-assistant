@@ -1,4 +1,0 @@
-2025-11-18T21:35:53 user: Please interview me on Python.
-2025-11-18T21:35:55 bot: Can you explain the difference between deep copy and shallow copy in Python, and provide an example of when you would use each?
-2025-11-18T21:36:16 user: Sure. Deterministic and probabilistic inventory models basically differ in how certain you are about demand and lead times. In a deterministic inventory model, you assume that both demand and lead times are known equally.
-2025-11-18T21:36:18 bot: How do you handle exceptions in Python, and can you give an example of a situation where you would use a try-except block?

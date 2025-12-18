@@ -1,2 +1,0 @@
-2025-12-15T16:28:29 user: So, please interview me on Python.
-2025-12-15T16:28:30 bot: How do you manage packages in Python, and can you explain the difference between `pip` and `conda`?
