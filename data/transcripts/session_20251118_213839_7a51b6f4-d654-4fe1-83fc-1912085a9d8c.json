@@ -1,0 +1,27 @@
+{
+  "session_started_at": "2025-11-18T21:38:39.451591",
+  "session_ended_at": "2025-11-18T21:39:09.986129",
+  "technology": "Please interview me on Python.",
+  "entries": [
+    {
+      "ts": "2025-11-18T21:38:43",
+      "role": "user",
+      "text": "Please interview me on Python."
+    },
+    {
+      "ts": "2025-11-18T21:38:45",
+      "role": "bot",
+      "text": "What are list comprehensions in Python and how do they differ from using a for loop to create a list?"
+    },
+    {
+      "ts": "2025-11-18T21:39:02",
+      "role": "user",
+      "text": "star jello"
+    },
+    {
+      "ts": "2025-11-18T21:39:03",
+      "role": "bot",
+      "text": "In Python, how would you handle exceptions to ensure that your program doesn't crash when an error occurs?"
+    }
+  ]
+}

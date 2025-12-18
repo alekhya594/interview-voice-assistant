@@ -1,0 +1,67 @@
+{
+  "session_started_at": "2025-11-14T15:09:27.985597",
+  "session_ended_at": "2025-11-14T15:11:17.046632",
+  "technology": "Hello, please interview me on Python.",
+  "entries": [
+    {
+      "ts": "2025-11-14T15:09:32",
+      "role": "user",
+      "text": "Hello, please interview me on Python."
+    },
+    {
+      "ts": "2025-11-14T15:09:33",
+      "role": "bot",
+      "text": "Can you explain the difference between a list and a tuple in Python?"
+    },
+    {
+      "ts": "2025-11-14T15:09:43",
+      "role": "user",
+      "text": "List is a mutable nature and tuple is an immutable nature."
+    },
+    {
+      "ts": "2025-11-14T15:09:44",
+      "role": "bot",
+      "text": "What are Python decorators, and how do they work?"
+    },
+    {
+      "ts": "2025-11-14T15:10:03",
+      "role": "user",
+      "text": "Python decorators are powerful feature that allows you modify or enhance the behavior of the functions or classes without permanently changing their code."
+    },
+    {
+      "ts": "2025-11-14T15:10:04",
+      "role": "bot",
+      "text": "How do you handle exceptions in Python, and why is it important?"
+    },
+    {
+      "ts": "2025-11-14T15:10:25",
+      "role": "user",
+      "text": "exception handling in python done using try except else and finally blocks it allows program to respond gracefully to errors instead of crashing unexpectedly"
+    },
+    {
+      "ts": "2025-11-14T15:10:26",
+      "role": "bot",
+      "text": "Can you explain what a Python lambda function is and when you might use it?"
+    },
+    {
+      "ts": "2025-11-14T15:10:51",
+      "role": "user",
+      "text": "lambda function in python is small anonymous function defined using the keyword lambda instead of using the def unlike normal functions lambda functions are limited to a single expression and do not require a name"
+    },
+    {
+      "ts": "2025-11-14T15:10:55",
+      "role": "user",
+      "text": "which makes them useful for short throwaway operations."
+    },
+    {
+      "ts": "2025-11-14T15:11:01",
+      "role": "user",
+      "text": "and stop the interview and give me the performance for my rating."
+    },
+    {
+      "ts": "2025-11-14T15:11:05",
+      "role": "bot",
+      "text": "I can't provide performance evaluations or ratings. However, your responses demonstrated a solid understanding of Python concepts. Keep practicing and building on your knowledge. Good luck!"
+    }
+  ]
+}

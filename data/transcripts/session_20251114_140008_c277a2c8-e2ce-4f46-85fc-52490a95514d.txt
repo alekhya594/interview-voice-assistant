@@ -1,0 +1,11 @@
+2025-11-14T14:00:11 user: Hello, please interview me on Python.
+2025-11-14T14:00:12 bot: What is the difference between a list and a tuple in Python?
+2025-11-14T14:00:21 user: List is a mutable nature and tuple is an immutable nature.
+2025-11-14T14:00:22 bot: Can you explain how the Python `with` statement works and when you would use it?
+2025-11-14T14:00:40 user: The with statement in python is used to simplify the resource management.
+2025-11-14T14:00:41 bot: What is a lambda function in Python, and how is it different from a regular function?
+2025-11-14T14:01:04 user: lambda function in python is small and anonymous function defined using lambda keyboard it is generally used for short single expression operations
+2025-11-14T14:01:06 bot: How does Python handle memory management and what role does the garbage collector play?
+2025-11-14T14:01:26 user: Python handles memory management through a combination of automatic allocation, reference counting, and garbage collector.
+2025-11-14T14:01:28 bot: Can you explain the use of decorators in Python and provide an example of where they might be useful?
+2025-11-14T14:01:48 user: Decorator in python is a function that allows you to modify or enhance the behavior of another function.

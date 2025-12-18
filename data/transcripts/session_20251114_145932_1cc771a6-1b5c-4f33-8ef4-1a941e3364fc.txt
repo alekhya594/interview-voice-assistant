@@ -1,0 +1,14 @@
+2025-11-14T14:59:35 user: Hello, please interview me on Python.
+2025-11-14T14:59:37 bot: In Python, what is the difference between a list and a tuple?
+2025-11-14T14:59:47 user: List is a mutable nature and tuple is an immutable nature.
+2025-11-14T14:59:48 bot: Can you explain the use of decorators in Python?
+2025-11-14T15:00:02 user: Decorators are the advanced concepts in Python. It is used to write a code in one function
+2025-11-14T15:00:06 user: And give the, does not modify the
+2025-11-14T15:00:08 user: function behavior.
+2025-11-14T15:00:09 bot: What is the Global Interpreter Lock (GIL) in Python?
+2025-11-14T15:00:19 user: OK.
+2025-11-14T15:00:21 bot: What are Python's data encapsulation methods, and how do they differ?
+2025-11-14T15:00:22 user: End the interview.
+2025-11-14T15:00:22 bot: Thank you for participating in the interview. Have a great
+2025-11-14T15:00:24 user: and give me the wiki.
+2025-11-14T15:00:25 bot: Thank you for participating in the interview. Have a great day!

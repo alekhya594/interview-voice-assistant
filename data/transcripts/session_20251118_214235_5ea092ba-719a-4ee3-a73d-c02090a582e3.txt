@@ -1,0 +1,7 @@
+2025-11-18T21:42:40 user: Hi, please interview me on Python.
+2025-11-18T21:42:41 bot: What is a lambda function in Python and how does it differ from a regular function?
+2025-11-18T21:43:14 user: Lambda function in Python is a small and anonymous function written in a single line using the keyword lambda. It mainly used
+2025-11-18T21:43:17 user: when we need to quicken temporary function.
+2025-11-18T21:43:19 bot: How do you handle exceptions in Python, and can you explain the use of the try and except blocks?
+2025-11-18T21:43:26 user: the phone is ringing
+2025-11-18T21:43:29 bot: What is the purpose of the `__init__` method in a Python class?
